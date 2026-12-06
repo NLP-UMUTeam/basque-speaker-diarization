@@ -38,25 +38,3 @@ results/training/segmentation/checkpoints/best.ckpt   # If segmentation was trai
 results/training/supervised/train_fit/models/
 results/training/ensemble/train_calibration/gate.json
 ```
-
-## Uploading weights
-
-Model directories are not ignored by Git. Git LFS patterns for checkpoints,
-safetensors, PyTorch weights and PLDA NPZ files are already in `.gitattributes`.
-Initialize Git LFS before adding your models:
-
-```bash
-git lfs install
-git add .gitattributes models/
-git commit -m "Add trained models"
-git push
-```
-
-GitHub blocks regular Git files above 100 MiB; use
-[Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
-for large weights. If a single weight file exceeds the per-file LFS limit of
-your plan, use sharded weights or a model-hosting service and update the model
-path/ID in `pipeline/config.json`.
-
-These folders currently contain placeholders, not trained weights. Retain the
-original access conditions and licenses of the models you distribute.
