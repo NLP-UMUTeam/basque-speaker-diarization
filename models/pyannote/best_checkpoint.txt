@@ -1,0 +1,1 @@
+/data/ronghao/diarizacion/euskera/pyannote/pyannote_finetuned/checkpoints/best.ckpt

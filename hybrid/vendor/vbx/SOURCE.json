@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/BUTSpeechFIT/VBx",
+  "revision": "57466e6e245d5cdfe2e88ee6503702ace3ffdd03",
+  "files": {
+    "VBx.py": {
+      "source": "https://raw.githubusercontent.com/BUTSpeechFIT/VBx/57466e6e245d5cdfe2e88ee6503702ace3ffdd03/VBx/VBx.py",
+      "sha256": "a75045a5ecca0a05fcdcb29e09047b03ad520474a63fb5085f55c4b5b756558b"
+    },
+    "LICENSE": {
+      "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  }
+}

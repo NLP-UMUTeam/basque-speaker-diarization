@@ -1,0 +1,18 @@
+{
+  "data_root": "../dataset",
+  "work_dir": "../results/training",
+  "models": {
+    "segmentation_checkpoint": "../models/pyannote/best.ckpt",
+    "asr": "../models/whisper"
+  },
+  "artifacts": {
+    "models_dir": null,
+    "gate": null
+  },
+  "ensemble": {
+    "final_stage": "ensemble_union"
+  },
+  "segmentation_training": {
+    "enabled": false
+  }
+}

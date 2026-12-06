@@ -1,0 +1,15 @@
+{
+  "data_root": "../dataset",
+  "work_dir": "../results/run",
+  "models": {
+    "segmentation_checkpoint": "../models/pyannote/best.ckpt",
+    "asr": "../models/whisper"
+  },
+  "artifacts": {
+    "models_dir": "../models/supervised",
+    "gate": "../models/ensemble/gate.json"
+  },
+  "ensemble": {
+    "final_stage": "ensemble_union"
+  }
+}

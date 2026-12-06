@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+*.log
+*.wav
+*.flac
+*.mp3
+*.rttm
+*.uem
+*.npz
+*.npy
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.memory.json
+*_asr.json
+results/*
+!results/README.md
+!results/challenge_test_results.csv
+# Model files are intentionally uploadable; large weights use Git LFS.
+!models/
+!models/**
+# Credentials remain excluded, including inside model folders.
+.env
+.env.*
+.DS_Store
