@@ -132,14 +132,9 @@ remain available in their respective folders.
 ## Evaluation and results
 
 The challenge organizers reported **31.46% DER** and **66.67% JER** on the twelve
-test recordings. Per-recording scores are in
-[results/challenge_test_results.csv](results/challenge_test_results.csv).
-Reproducing those scores requires the original trained models and settings.
+test recordings. 
 
 The supervised scripts report internal DER. For challenge DER/JER, use
 [evaluation/evaluate_diarization.py](evaluation/evaluate_diarization.py) with the
 official toolkit and Perl, as described in [evaluation/README.md](evaluation/README.md).
 
-The experimental DiCoW recognizer and Whisper fine-tuning are outside this
-diarization repository. Original VBx licensing and source information are
-preserved under `hybrid/vendor/vbx/`.
