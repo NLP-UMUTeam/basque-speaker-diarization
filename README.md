@@ -5,6 +5,13 @@ for the Basque speaker diarization project. The approach combines adapted pyanno
 segmentation, acoustic speaker profiles, contextual reranking, supervised learning
 and ensemble decisions. Whisper and LaBSE provide textual evidence for reranking.
 
+<p align="center">
+  <img src="./diarization-architecture.png" alt="" width="60%">
+  <br>
+  <em>System architecture for Basque speaker diarization and transcription.</em>
+</p>
+
+
 ## Repository structure
 
 ```text
