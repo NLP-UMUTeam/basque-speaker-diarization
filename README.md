@@ -6,7 +6,7 @@ segmentation, acoustic speaker profiles, contextual reranking, supervised learni
 and ensemble decisions. Whisper and LaBSE provide textual evidence for reranking.
 
 <p align="center">
-  <img src="./diarization-architecture.png" alt="" width="60%">
+  <img src="./diarization-architecture_v1.png" alt="" width="60%">
   <br>
   <em>System architecture for Basque speaker diarization and transcription.</em>
 </p>
