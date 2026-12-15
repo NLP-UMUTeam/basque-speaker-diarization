@@ -1,11 +1,11 @@
 # Contextual Reranking and Ensemble Learning for Basque Speaker Diarization
 
 <p align="center">
+  <img src="./euskorpora.png" alt="Euskorpora" height="68" align="middle">
   <img src="./logo_umuteam.png" alt="UMUTeam, Universidad de Murcia" height="80" align="middle">
   &emsp;
   <img src="./logo_tecnomod.png" alt="TECNOMOD" height="56" align="middle">
   &emsp;
-  <img src="./euskorpora.png" alt="Euskorpora" height="68" align="middle">
 </p>
 
 This repository contains the training, inference, reranking and evaluation scripts
