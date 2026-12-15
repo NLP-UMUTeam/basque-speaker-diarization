@@ -1,5 +1,13 @@
 # Contextual Reranking and Ensemble Learning for Basque Speaker Diarization
 
+<p align="center">
+  <img src="./logo_umuteam.png" alt="UMUTeam, Universidad de Murcia" height="80" align="middle">
+  &emsp;
+  <img src="./logo_tecnomod.png" alt="TECNOMOD" height="56" align="middle">
+  &emsp;
+  <img src="./euskorpora.png" alt="Euskorpora" height="68" align="middle">
+</p>
+
 This repository contains the training, inference, reranking and evaluation scripts
 for the Basque speaker diarization project. The approach combines adapted pyannote
 segmentation, acoustic speaker profiles, contextual reranking, supervised learning
@@ -144,4 +152,10 @@ test recordings.
 The supervised scripts report internal DER. For challenge DER/JER, use
 [evaluation/evaluate_diarization.py](evaluation/evaluate_diarization.py) with the
 official toolkit and Perl, as described in [evaluation/README.md](evaluation/README.md).
+
+## Acknowledgments
+
+We also thank Euskorpora for organizing the Basque Speaker Diarization Challenge, making the corpus available and evaluating our submission.
+
+
 
